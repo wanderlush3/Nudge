@@ -126,7 +126,7 @@ Open `test.html` in a browser. Paste any generated nudge output into the page bo
 
 ## 📄 License
 
-This project does not currently specify a license. Contact the author for usage terms.
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
